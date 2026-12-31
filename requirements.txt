@@ -1,6 +1,6 @@
 streamlit
 pandas
-numpy==2.2.6
+numpy==2.2.5
 plotly
 scikit-learn
 umap-learn
