@@ -4,3 +4,4 @@ numpy
 plotly
 scikit-learn
 umap-learn
+matplotlib==3.11.2
